@@ -5,6 +5,12 @@ Operator console aesthetic. No stock photography required. Pure typography, code
 
 Live demo: **https://ifekri.github.io** · Fork-friendly · MIT licensed
 
+<p algin="center">
+
+[![](./ifekri.png 'ifekri template repo page')](https://ifekri.github.io 'ifekri template repo page')
+
+</p>
+
 ---
 
 ## Features
